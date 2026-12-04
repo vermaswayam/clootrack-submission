@@ -13,3 +13,7 @@ This repository contains a selection of backend and frontend source files. Appli
 - `frontend/src/App.jsx`
 - `frontend/src/styles.css`
 - `frontend/vite.config.js`
+
+## AI tools
+
+OpenAI Codex/ChatGPT assisted with implementation and repository preparation.
