@@ -1,0 +1,13 @@
+.env
+.venv/
+.tools/
+.docker-local/
+__pycache__/
+*.pyc
+*.sqlite3
+node_modules/
+dist/
+my_labels.csv
+evaluation.txt
+.pytest_cache/
+starter/
